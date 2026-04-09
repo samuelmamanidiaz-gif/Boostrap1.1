@@ -1,0 +1,39 @@
+.contenedor {
+    background-color: gray;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    grid-template-areas: "titl titl titl" "menu menu menu" "car1 car2 carr" "pie pie pie";
+}
+
+.titl {
+    background-color: black;
+    grid-area: titl;
+    padding: 10px;
+}
+
+.menu {
+    background-color: black;
+    grid-area: menu;
+}
+
+.car1 {
+    background-color: black;
+    grid-area: car1;
+}
+
+.car2 {
+    background-color: black;
+    grid-area: car2;
+}
+
+.carr {
+    background-color: black;
+    grid-area: carr;
+}
+
+.pie {
+    background-color: black);
+    grid-area: pie;
+}
